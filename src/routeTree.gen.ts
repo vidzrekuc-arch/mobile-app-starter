@@ -10,33 +10,506 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiPublicAccountRouteImport } from './routes/api/public/account'
+import { Route as ApiPublicActivityRouteImport } from './routes/api/public/activity'
+import { Route as ApiPublicCatalogRouteImport } from './routes/api/public/catalog'
+import { Route as ApiPublicCategoriesRouteImport } from './routes/api/public/categories'
+import { Route as ApiPublicCustomersRouteImport } from './routes/api/public/customers'
+import { Route as ApiPublicDashboardRouteImport } from './routes/api/public/dashboard'
+import { Route as ApiPublicEmployeesRouteImport } from './routes/api/public/employees'
+import { Route as ApiPublicExpensesRouteImport } from './routes/api/public/expenses'
+import { Route as ApiPublicExportRouteImport } from './routes/api/public/export'
+import { Route as ApiPublicLocationRouteImport } from './routes/api/public/location'
+import { Route as ApiPublicMeRouteImport } from './routes/api/public/me'
+import { Route as ApiPublicNotificationsRouteImport } from './routes/api/public/notifications'
+import { Route as ApiPublicPresenceRouteImport } from './routes/api/public/presence'
+import { Route as ApiPublicProductsRouteImport } from './routes/api/public/products'
+import { Route as ApiPublicRefundsRouteImport } from './routes/api/public/refunds'
+import { Route as ApiPublicReportsRouteImport } from './routes/api/public/reports'
+import { Route as ApiPublicSalesRouteImport } from './routes/api/public/sales'
+import { Route as ApiPublicSettingsRouteImport } from './routes/api/public/settings'
+import { Route as ApiPublicSetupStatusRouteImport } from './routes/api/public/setup-status'
+import { Route as ApiPublicStockRouteImport } from './routes/api/public/stock'
+import { Route as ApiPublicSuppliersRouteImport } from './routes/api/public/suppliers'
+import { Route as ApiPublicUnitsRouteImport } from './routes/api/public/units'
+import { Route as ApiPublicVersionRouteImport } from './routes/api/public/version'
+import { Route as ApiPublicCatalogLookupRouteImport } from './routes/api/public/catalog.lookup'
+import { Route as ApiPublicCustomersIdRouteImport } from './routes/api/public/customers.$id'
+import { Route as ApiPublicEmployeesIdRouteImport } from './routes/api/public/employees.$id'
+import { Route as ApiPublicExpensesIdRouteImport } from './routes/api/public/expenses.$id'
+import { Route as ApiPublicProductsIdRouteImport } from './routes/api/public/products.$id'
+import { Route as ApiPublicRefundsIdRouteImport } from './routes/api/public/refunds.$id'
+import { Route as ApiPublicSalesIdRouteImport } from './routes/api/public/sales.$id'
+import { Route as ApiPublicSalesFindRouteImport } from './routes/api/public/sales.find'
+import { Route as ApiPublicStockReceiptsRouteImport } from './routes/api/public/stock.receipts'
+import { Route as ApiPublicSuppliersIdRouteImport } from './routes/api/public/suppliers.$id'
+import { Route as ApiPublicUnitsIdRouteImport } from './routes/api/public/units.$id'
+import { Route as ApiPublicCatalogProductIdUnitsRouteImport } from './routes/api/public/catalog.$productId.units'
+import { Route as ApiPublicRefundsItemsIdRouteImport } from './routes/api/public/refunds.items.$id'
+import { Route as ApiPublicStockReceiptsIdRouteImport } from './routes/api/public/stock.receipts.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicAccountRoute = ApiPublicAccountRouteImport.update({
+  id: '/api/public/account',
+  path: '/api/public/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicActivityRoute = ApiPublicActivityRouteImport.update({
+  id: '/api/public/activity',
+  path: '/api/public/activity',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCatalogRoute = ApiPublicCatalogRouteImport.update({
+  id: '/api/public/catalog',
+  path: '/api/public/catalog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCategoriesRoute = ApiPublicCategoriesRouteImport.update({
+  id: '/api/public/categories',
+  path: '/api/public/categories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCustomersRoute = ApiPublicCustomersRouteImport.update({
+  id: '/api/public/customers',
+  path: '/api/public/customers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicDashboardRoute = ApiPublicDashboardRouteImport.update({
+  id: '/api/public/dashboard',
+  path: '/api/public/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicEmployeesRoute = ApiPublicEmployeesRouteImport.update({
+  id: '/api/public/employees',
+  path: '/api/public/employees',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicExpensesRoute = ApiPublicExpensesRouteImport.update({
+  id: '/api/public/expenses',
+  path: '/api/public/expenses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicExportRoute = ApiPublicExportRouteImport.update({
+  id: '/api/public/export',
+  path: '/api/public/export',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicLocationRoute = ApiPublicLocationRouteImport.update({
+  id: '/api/public/location',
+  path: '/api/public/location',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicMeRoute = ApiPublicMeRouteImport.update({
+  id: '/api/public/me',
+  path: '/api/public/me',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicNotificationsRoute = ApiPublicNotificationsRouteImport.update({
+  id: '/api/public/notifications',
+  path: '/api/public/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicPresenceRoute = ApiPublicPresenceRouteImport.update({
+  id: '/api/public/presence',
+  path: '/api/public/presence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicProductsRoute = ApiPublicProductsRouteImport.update({
+  id: '/api/public/products',
+  path: '/api/public/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicRefundsRoute = ApiPublicRefundsRouteImport.update({
+  id: '/api/public/refunds',
+  path: '/api/public/refunds',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicReportsRoute = ApiPublicReportsRouteImport.update({
+  id: '/api/public/reports',
+  path: '/api/public/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicSalesRoute = ApiPublicSalesRouteImport.update({
+  id: '/api/public/sales',
+  path: '/api/public/sales',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicSettingsRoute = ApiPublicSettingsRouteImport.update({
+  id: '/api/public/settings',
+  path: '/api/public/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicSetupStatusRoute = ApiPublicSetupStatusRouteImport.update({
+  id: '/api/public/setup-status',
+  path: '/api/public/setup-status',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicStockRoute = ApiPublicStockRouteImport.update({
+  id: '/api/public/stock',
+  path: '/api/public/stock',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicSuppliersRoute = ApiPublicSuppliersRouteImport.update({
+  id: '/api/public/suppliers',
+  path: '/api/public/suppliers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicUnitsRoute = ApiPublicUnitsRouteImport.update({
+  id: '/api/public/units',
+  path: '/api/public/units',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicVersionRoute = ApiPublicVersionRouteImport.update({
+  id: '/api/public/version',
+  path: '/api/public/version',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCatalogLookupRoute = ApiPublicCatalogLookupRouteImport.update({
+  id: '/lookup',
+  path: '/lookup',
+  getParentRoute: () => ApiPublicCatalogRoute,
+} as any)
+const ApiPublicCustomersIdRoute = ApiPublicCustomersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicCustomersRoute,
+} as any)
+const ApiPublicEmployeesIdRoute = ApiPublicEmployeesIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicEmployeesRoute,
+} as any)
+const ApiPublicExpensesIdRoute = ApiPublicExpensesIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicExpensesRoute,
+} as any)
+const ApiPublicProductsIdRoute = ApiPublicProductsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicProductsRoute,
+} as any)
+const ApiPublicRefundsIdRoute = ApiPublicRefundsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicRefundsRoute,
+} as any)
+const ApiPublicSalesIdRoute = ApiPublicSalesIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicSalesRoute,
+} as any)
+const ApiPublicSalesFindRoute = ApiPublicSalesFindRouteImport.update({
+  id: '/find',
+  path: '/find',
+  getParentRoute: () => ApiPublicSalesRoute,
+} as any)
+const ApiPublicStockReceiptsRoute = ApiPublicStockReceiptsRouteImport.update({
+  id: '/receipts',
+  path: '/receipts',
+  getParentRoute: () => ApiPublicStockRoute,
+} as any)
+const ApiPublicSuppliersIdRoute = ApiPublicSuppliersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicSuppliersRoute,
+} as any)
+const ApiPublicUnitsIdRoute = ApiPublicUnitsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiPublicUnitsRoute,
+} as any)
+const ApiPublicCatalogProductIdUnitsRoute =
+  ApiPublicCatalogProductIdUnitsRouteImport.update({
+    id: '/$productId/units',
+    path: '/$productId/units',
+    getParentRoute: () => ApiPublicCatalogRoute,
+  } as any)
+const ApiPublicRefundsItemsIdRoute = ApiPublicRefundsItemsIdRouteImport.update({
+  id: '/items/$id',
+  path: '/items/$id',
+  getParentRoute: () => ApiPublicRefundsRoute,
+} as any)
+const ApiPublicStockReceiptsIdRoute =
+  ApiPublicStockReceiptsIdRouteImport.update({
+    id: '/$id',
+    path: '/$id',
+    getParentRoute: () => ApiPublicStockReceiptsRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/public/account': typeof ApiPublicAccountRoute
+  '/api/public/activity': typeof ApiPublicActivityRoute
+  '/api/public/catalog': typeof ApiPublicCatalogRouteWithChildren
+  '/api/public/categories': typeof ApiPublicCategoriesRoute
+  '/api/public/customers': typeof ApiPublicCustomersRouteWithChildren
+  '/api/public/dashboard': typeof ApiPublicDashboardRoute
+  '/api/public/employees': typeof ApiPublicEmployeesRouteWithChildren
+  '/api/public/expenses': typeof ApiPublicExpensesRouteWithChildren
+  '/api/public/export': typeof ApiPublicExportRoute
+  '/api/public/location': typeof ApiPublicLocationRoute
+  '/api/public/me': typeof ApiPublicMeRoute
+  '/api/public/notifications': typeof ApiPublicNotificationsRoute
+  '/api/public/presence': typeof ApiPublicPresenceRoute
+  '/api/public/products': typeof ApiPublicProductsRouteWithChildren
+  '/api/public/refunds': typeof ApiPublicRefundsRouteWithChildren
+  '/api/public/reports': typeof ApiPublicReportsRoute
+  '/api/public/sales': typeof ApiPublicSalesRouteWithChildren
+  '/api/public/settings': typeof ApiPublicSettingsRoute
+  '/api/public/setup-status': typeof ApiPublicSetupStatusRoute
+  '/api/public/stock': typeof ApiPublicStockRouteWithChildren
+  '/api/public/suppliers': typeof ApiPublicSuppliersRouteWithChildren
+  '/api/public/units': typeof ApiPublicUnitsRouteWithChildren
+  '/api/public/version': typeof ApiPublicVersionRoute
+  '/api/public/catalog/lookup': typeof ApiPublicCatalogLookupRoute
+  '/api/public/customers/$id': typeof ApiPublicCustomersIdRoute
+  '/api/public/employees/$id': typeof ApiPublicEmployeesIdRoute
+  '/api/public/expenses/$id': typeof ApiPublicExpensesIdRoute
+  '/api/public/products/$id': typeof ApiPublicProductsIdRoute
+  '/api/public/refunds/$id': typeof ApiPublicRefundsIdRoute
+  '/api/public/sales/$id': typeof ApiPublicSalesIdRoute
+  '/api/public/sales/find': typeof ApiPublicSalesFindRoute
+  '/api/public/stock/receipts': typeof ApiPublicStockReceiptsRouteWithChildren
+  '/api/public/suppliers/$id': typeof ApiPublicSuppliersIdRoute
+  '/api/public/units/$id': typeof ApiPublicUnitsIdRoute
+  '/api/public/catalog/$productId/units': typeof ApiPublicCatalogProductIdUnitsRoute
+  '/api/public/refunds/items/$id': typeof ApiPublicRefundsItemsIdRoute
+  '/api/public/stock/receipts/$id': typeof ApiPublicStockReceiptsIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/public/account': typeof ApiPublicAccountRoute
+  '/api/public/activity': typeof ApiPublicActivityRoute
+  '/api/public/catalog': typeof ApiPublicCatalogRouteWithChildren
+  '/api/public/categories': typeof ApiPublicCategoriesRoute
+  '/api/public/customers': typeof ApiPublicCustomersRouteWithChildren
+  '/api/public/dashboard': typeof ApiPublicDashboardRoute
+  '/api/public/employees': typeof ApiPublicEmployeesRouteWithChildren
+  '/api/public/expenses': typeof ApiPublicExpensesRouteWithChildren
+  '/api/public/export': typeof ApiPublicExportRoute
+  '/api/public/location': typeof ApiPublicLocationRoute
+  '/api/public/me': typeof ApiPublicMeRoute
+  '/api/public/notifications': typeof ApiPublicNotificationsRoute
+  '/api/public/presence': typeof ApiPublicPresenceRoute
+  '/api/public/products': typeof ApiPublicProductsRouteWithChildren
+  '/api/public/refunds': typeof ApiPublicRefundsRouteWithChildren
+  '/api/public/reports': typeof ApiPublicReportsRoute
+  '/api/public/sales': typeof ApiPublicSalesRouteWithChildren
+  '/api/public/settings': typeof ApiPublicSettingsRoute
+  '/api/public/setup-status': typeof ApiPublicSetupStatusRoute
+  '/api/public/stock': typeof ApiPublicStockRouteWithChildren
+  '/api/public/suppliers': typeof ApiPublicSuppliersRouteWithChildren
+  '/api/public/units': typeof ApiPublicUnitsRouteWithChildren
+  '/api/public/version': typeof ApiPublicVersionRoute
+  '/api/public/catalog/lookup': typeof ApiPublicCatalogLookupRoute
+  '/api/public/customers/$id': typeof ApiPublicCustomersIdRoute
+  '/api/public/employees/$id': typeof ApiPublicEmployeesIdRoute
+  '/api/public/expenses/$id': typeof ApiPublicExpensesIdRoute
+  '/api/public/products/$id': typeof ApiPublicProductsIdRoute
+  '/api/public/refunds/$id': typeof ApiPublicRefundsIdRoute
+  '/api/public/sales/$id': typeof ApiPublicSalesIdRoute
+  '/api/public/sales/find': typeof ApiPublicSalesFindRoute
+  '/api/public/stock/receipts': typeof ApiPublicStockReceiptsRouteWithChildren
+  '/api/public/suppliers/$id': typeof ApiPublicSuppliersIdRoute
+  '/api/public/units/$id': typeof ApiPublicUnitsIdRoute
+  '/api/public/catalog/$productId/units': typeof ApiPublicCatalogProductIdUnitsRoute
+  '/api/public/refunds/items/$id': typeof ApiPublicRefundsItemsIdRoute
+  '/api/public/stock/receipts/$id': typeof ApiPublicStockReceiptsIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/public/account': typeof ApiPublicAccountRoute
+  '/api/public/activity': typeof ApiPublicActivityRoute
+  '/api/public/catalog': typeof ApiPublicCatalogRouteWithChildren
+  '/api/public/categories': typeof ApiPublicCategoriesRoute
+  '/api/public/customers': typeof ApiPublicCustomersRouteWithChildren
+  '/api/public/dashboard': typeof ApiPublicDashboardRoute
+  '/api/public/employees': typeof ApiPublicEmployeesRouteWithChildren
+  '/api/public/expenses': typeof ApiPublicExpensesRouteWithChildren
+  '/api/public/export': typeof ApiPublicExportRoute
+  '/api/public/location': typeof ApiPublicLocationRoute
+  '/api/public/me': typeof ApiPublicMeRoute
+  '/api/public/notifications': typeof ApiPublicNotificationsRoute
+  '/api/public/presence': typeof ApiPublicPresenceRoute
+  '/api/public/products': typeof ApiPublicProductsRouteWithChildren
+  '/api/public/refunds': typeof ApiPublicRefundsRouteWithChildren
+  '/api/public/reports': typeof ApiPublicReportsRoute
+  '/api/public/sales': typeof ApiPublicSalesRouteWithChildren
+  '/api/public/settings': typeof ApiPublicSettingsRoute
+  '/api/public/setup-status': typeof ApiPublicSetupStatusRoute
+  '/api/public/stock': typeof ApiPublicStockRouteWithChildren
+  '/api/public/suppliers': typeof ApiPublicSuppliersRouteWithChildren
+  '/api/public/units': typeof ApiPublicUnitsRouteWithChildren
+  '/api/public/version': typeof ApiPublicVersionRoute
+  '/api/public/catalog/lookup': typeof ApiPublicCatalogLookupRoute
+  '/api/public/customers/$id': typeof ApiPublicCustomersIdRoute
+  '/api/public/employees/$id': typeof ApiPublicEmployeesIdRoute
+  '/api/public/expenses/$id': typeof ApiPublicExpensesIdRoute
+  '/api/public/products/$id': typeof ApiPublicProductsIdRoute
+  '/api/public/refunds/$id': typeof ApiPublicRefundsIdRoute
+  '/api/public/sales/$id': typeof ApiPublicSalesIdRoute
+  '/api/public/sales/find': typeof ApiPublicSalesFindRoute
+  '/api/public/stock/receipts': typeof ApiPublicStockReceiptsRouteWithChildren
+  '/api/public/suppliers/$id': typeof ApiPublicSuppliersIdRoute
+  '/api/public/units/$id': typeof ApiPublicUnitsIdRoute
+  '/api/public/catalog/$productId/units': typeof ApiPublicCatalogProductIdUnitsRoute
+  '/api/public/refunds/items/$id': typeof ApiPublicRefundsItemsIdRoute
+  '/api/public/stock/receipts/$id': typeof ApiPublicStockReceiptsIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/api/public/account'
+    | '/api/public/activity'
+    | '/api/public/catalog'
+    | '/api/public/categories'
+    | '/api/public/customers'
+    | '/api/public/dashboard'
+    | '/api/public/employees'
+    | '/api/public/expenses'
+    | '/api/public/export'
+    | '/api/public/location'
+    | '/api/public/me'
+    | '/api/public/notifications'
+    | '/api/public/presence'
+    | '/api/public/products'
+    | '/api/public/refunds'
+    | '/api/public/reports'
+    | '/api/public/sales'
+    | '/api/public/settings'
+    | '/api/public/setup-status'
+    | '/api/public/stock'
+    | '/api/public/suppliers'
+    | '/api/public/units'
+    | '/api/public/version'
+    | '/api/public/catalog/lookup'
+    | '/api/public/customers/$id'
+    | '/api/public/employees/$id'
+    | '/api/public/expenses/$id'
+    | '/api/public/products/$id'
+    | '/api/public/refunds/$id'
+    | '/api/public/sales/$id'
+    | '/api/public/sales/find'
+    | '/api/public/stock/receipts'
+    | '/api/public/suppliers/$id'
+    | '/api/public/units/$id'
+    | '/api/public/catalog/$productId/units'
+    | '/api/public/refunds/items/$id'
+    | '/api/public/stock/receipts/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/api/public/account'
+    | '/api/public/activity'
+    | '/api/public/catalog'
+    | '/api/public/categories'
+    | '/api/public/customers'
+    | '/api/public/dashboard'
+    | '/api/public/employees'
+    | '/api/public/expenses'
+    | '/api/public/export'
+    | '/api/public/location'
+    | '/api/public/me'
+    | '/api/public/notifications'
+    | '/api/public/presence'
+    | '/api/public/products'
+    | '/api/public/refunds'
+    | '/api/public/reports'
+    | '/api/public/sales'
+    | '/api/public/settings'
+    | '/api/public/setup-status'
+    | '/api/public/stock'
+    | '/api/public/suppliers'
+    | '/api/public/units'
+    | '/api/public/version'
+    | '/api/public/catalog/lookup'
+    | '/api/public/customers/$id'
+    | '/api/public/employees/$id'
+    | '/api/public/expenses/$id'
+    | '/api/public/products/$id'
+    | '/api/public/refunds/$id'
+    | '/api/public/sales/$id'
+    | '/api/public/sales/find'
+    | '/api/public/stock/receipts'
+    | '/api/public/suppliers/$id'
+    | '/api/public/units/$id'
+    | '/api/public/catalog/$productId/units'
+    | '/api/public/refunds/items/$id'
+    | '/api/public/stock/receipts/$id'
+  id:
+    | '__root__'
+    | '/'
+    | '/api/public/account'
+    | '/api/public/activity'
+    | '/api/public/catalog'
+    | '/api/public/categories'
+    | '/api/public/customers'
+    | '/api/public/dashboard'
+    | '/api/public/employees'
+    | '/api/public/expenses'
+    | '/api/public/export'
+    | '/api/public/location'
+    | '/api/public/me'
+    | '/api/public/notifications'
+    | '/api/public/presence'
+    | '/api/public/products'
+    | '/api/public/refunds'
+    | '/api/public/reports'
+    | '/api/public/sales'
+    | '/api/public/settings'
+    | '/api/public/setup-status'
+    | '/api/public/stock'
+    | '/api/public/suppliers'
+    | '/api/public/units'
+    | '/api/public/version'
+    | '/api/public/catalog/lookup'
+    | '/api/public/customers/$id'
+    | '/api/public/employees/$id'
+    | '/api/public/expenses/$id'
+    | '/api/public/products/$id'
+    | '/api/public/refunds/$id'
+    | '/api/public/sales/$id'
+    | '/api/public/sales/find'
+    | '/api/public/stock/receipts'
+    | '/api/public/suppliers/$id'
+    | '/api/public/units/$id'
+    | '/api/public/catalog/$productId/units'
+    | '/api/public/refunds/items/$id'
+    | '/api/public/stock/receipts/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiPublicAccountRoute: typeof ApiPublicAccountRoute
+  ApiPublicActivityRoute: typeof ApiPublicActivityRoute
+  ApiPublicCatalogRoute: typeof ApiPublicCatalogRouteWithChildren
+  ApiPublicCategoriesRoute: typeof ApiPublicCategoriesRoute
+  ApiPublicCustomersRoute: typeof ApiPublicCustomersRouteWithChildren
+  ApiPublicDashboardRoute: typeof ApiPublicDashboardRoute
+  ApiPublicEmployeesRoute: typeof ApiPublicEmployeesRouteWithChildren
+  ApiPublicExpensesRoute: typeof ApiPublicExpensesRouteWithChildren
+  ApiPublicExportRoute: typeof ApiPublicExportRoute
+  ApiPublicLocationRoute: typeof ApiPublicLocationRoute
+  ApiPublicMeRoute: typeof ApiPublicMeRoute
+  ApiPublicNotificationsRoute: typeof ApiPublicNotificationsRoute
+  ApiPublicPresenceRoute: typeof ApiPublicPresenceRoute
+  ApiPublicProductsRoute: typeof ApiPublicProductsRouteWithChildren
+  ApiPublicRefundsRoute: typeof ApiPublicRefundsRouteWithChildren
+  ApiPublicReportsRoute: typeof ApiPublicReportsRoute
+  ApiPublicSalesRoute: typeof ApiPublicSalesRouteWithChildren
+  ApiPublicSettingsRoute: typeof ApiPublicSettingsRoute
+  ApiPublicSetupStatusRoute: typeof ApiPublicSetupStatusRoute
+  ApiPublicStockRoute: typeof ApiPublicStockRouteWithChildren
+  ApiPublicSuppliersRoute: typeof ApiPublicSuppliersRouteWithChildren
+  ApiPublicUnitsRoute: typeof ApiPublicUnitsRouteWithChildren
+  ApiPublicVersionRoute: typeof ApiPublicVersionRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +521,426 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/account': {
+      id: '/api/public/account'
+      path: '/api/public/account'
+      fullPath: '/api/public/account'
+      preLoaderRoute: typeof ApiPublicAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/activity': {
+      id: '/api/public/activity'
+      path: '/api/public/activity'
+      fullPath: '/api/public/activity'
+      preLoaderRoute: typeof ApiPublicActivityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/catalog': {
+      id: '/api/public/catalog'
+      path: '/api/public/catalog'
+      fullPath: '/api/public/catalog'
+      preLoaderRoute: typeof ApiPublicCatalogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/categories': {
+      id: '/api/public/categories'
+      path: '/api/public/categories'
+      fullPath: '/api/public/categories'
+      preLoaderRoute: typeof ApiPublicCategoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/customers': {
+      id: '/api/public/customers'
+      path: '/api/public/customers'
+      fullPath: '/api/public/customers'
+      preLoaderRoute: typeof ApiPublicCustomersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/dashboard': {
+      id: '/api/public/dashboard'
+      path: '/api/public/dashboard'
+      fullPath: '/api/public/dashboard'
+      preLoaderRoute: typeof ApiPublicDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/employees': {
+      id: '/api/public/employees'
+      path: '/api/public/employees'
+      fullPath: '/api/public/employees'
+      preLoaderRoute: typeof ApiPublicEmployeesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/expenses': {
+      id: '/api/public/expenses'
+      path: '/api/public/expenses'
+      fullPath: '/api/public/expenses'
+      preLoaderRoute: typeof ApiPublicExpensesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/export': {
+      id: '/api/public/export'
+      path: '/api/public/export'
+      fullPath: '/api/public/export'
+      preLoaderRoute: typeof ApiPublicExportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/location': {
+      id: '/api/public/location'
+      path: '/api/public/location'
+      fullPath: '/api/public/location'
+      preLoaderRoute: typeof ApiPublicLocationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/me': {
+      id: '/api/public/me'
+      path: '/api/public/me'
+      fullPath: '/api/public/me'
+      preLoaderRoute: typeof ApiPublicMeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/notifications': {
+      id: '/api/public/notifications'
+      path: '/api/public/notifications'
+      fullPath: '/api/public/notifications'
+      preLoaderRoute: typeof ApiPublicNotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/presence': {
+      id: '/api/public/presence'
+      path: '/api/public/presence'
+      fullPath: '/api/public/presence'
+      preLoaderRoute: typeof ApiPublicPresenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/products': {
+      id: '/api/public/products'
+      path: '/api/public/products'
+      fullPath: '/api/public/products'
+      preLoaderRoute: typeof ApiPublicProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/refunds': {
+      id: '/api/public/refunds'
+      path: '/api/public/refunds'
+      fullPath: '/api/public/refunds'
+      preLoaderRoute: typeof ApiPublicRefundsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/reports': {
+      id: '/api/public/reports'
+      path: '/api/public/reports'
+      fullPath: '/api/public/reports'
+      preLoaderRoute: typeof ApiPublicReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/sales': {
+      id: '/api/public/sales'
+      path: '/api/public/sales'
+      fullPath: '/api/public/sales'
+      preLoaderRoute: typeof ApiPublicSalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/settings': {
+      id: '/api/public/settings'
+      path: '/api/public/settings'
+      fullPath: '/api/public/settings'
+      preLoaderRoute: typeof ApiPublicSettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/setup-status': {
+      id: '/api/public/setup-status'
+      path: '/api/public/setup-status'
+      fullPath: '/api/public/setup-status'
+      preLoaderRoute: typeof ApiPublicSetupStatusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/stock': {
+      id: '/api/public/stock'
+      path: '/api/public/stock'
+      fullPath: '/api/public/stock'
+      preLoaderRoute: typeof ApiPublicStockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/suppliers': {
+      id: '/api/public/suppliers'
+      path: '/api/public/suppliers'
+      fullPath: '/api/public/suppliers'
+      preLoaderRoute: typeof ApiPublicSuppliersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/units': {
+      id: '/api/public/units'
+      path: '/api/public/units'
+      fullPath: '/api/public/units'
+      preLoaderRoute: typeof ApiPublicUnitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/version': {
+      id: '/api/public/version'
+      path: '/api/public/version'
+      fullPath: '/api/public/version'
+      preLoaderRoute: typeof ApiPublicVersionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/catalog/lookup': {
+      id: '/api/public/catalog/lookup'
+      path: '/lookup'
+      fullPath: '/api/public/catalog/lookup'
+      preLoaderRoute: typeof ApiPublicCatalogLookupRouteImport
+      parentRoute: typeof ApiPublicCatalogRoute
+    }
+    '/api/public/customers/$id': {
+      id: '/api/public/customers/$id'
+      path: '/$id'
+      fullPath: '/api/public/customers/$id'
+      preLoaderRoute: typeof ApiPublicCustomersIdRouteImport
+      parentRoute: typeof ApiPublicCustomersRoute
+    }
+    '/api/public/employees/$id': {
+      id: '/api/public/employees/$id'
+      path: '/$id'
+      fullPath: '/api/public/employees/$id'
+      preLoaderRoute: typeof ApiPublicEmployeesIdRouteImport
+      parentRoute: typeof ApiPublicEmployeesRoute
+    }
+    '/api/public/expenses/$id': {
+      id: '/api/public/expenses/$id'
+      path: '/$id'
+      fullPath: '/api/public/expenses/$id'
+      preLoaderRoute: typeof ApiPublicExpensesIdRouteImport
+      parentRoute: typeof ApiPublicExpensesRoute
+    }
+    '/api/public/products/$id': {
+      id: '/api/public/products/$id'
+      path: '/$id'
+      fullPath: '/api/public/products/$id'
+      preLoaderRoute: typeof ApiPublicProductsIdRouteImport
+      parentRoute: typeof ApiPublicProductsRoute
+    }
+    '/api/public/refunds/$id': {
+      id: '/api/public/refunds/$id'
+      path: '/$id'
+      fullPath: '/api/public/refunds/$id'
+      preLoaderRoute: typeof ApiPublicRefundsIdRouteImport
+      parentRoute: typeof ApiPublicRefundsRoute
+    }
+    '/api/public/sales/$id': {
+      id: '/api/public/sales/$id'
+      path: '/$id'
+      fullPath: '/api/public/sales/$id'
+      preLoaderRoute: typeof ApiPublicSalesIdRouteImport
+      parentRoute: typeof ApiPublicSalesRoute
+    }
+    '/api/public/sales/find': {
+      id: '/api/public/sales/find'
+      path: '/find'
+      fullPath: '/api/public/sales/find'
+      preLoaderRoute: typeof ApiPublicSalesFindRouteImport
+      parentRoute: typeof ApiPublicSalesRoute
+    }
+    '/api/public/stock/receipts': {
+      id: '/api/public/stock/receipts'
+      path: '/receipts'
+      fullPath: '/api/public/stock/receipts'
+      preLoaderRoute: typeof ApiPublicStockReceiptsRouteImport
+      parentRoute: typeof ApiPublicStockRoute
+    }
+    '/api/public/suppliers/$id': {
+      id: '/api/public/suppliers/$id'
+      path: '/$id'
+      fullPath: '/api/public/suppliers/$id'
+      preLoaderRoute: typeof ApiPublicSuppliersIdRouteImport
+      parentRoute: typeof ApiPublicSuppliersRoute
+    }
+    '/api/public/units/$id': {
+      id: '/api/public/units/$id'
+      path: '/$id'
+      fullPath: '/api/public/units/$id'
+      preLoaderRoute: typeof ApiPublicUnitsIdRouteImport
+      parentRoute: typeof ApiPublicUnitsRoute
+    }
+    '/api/public/catalog/$productId/units': {
+      id: '/api/public/catalog/$productId/units'
+      path: '/$productId/units'
+      fullPath: '/api/public/catalog/$productId/units'
+      preLoaderRoute: typeof ApiPublicCatalogProductIdUnitsRouteImport
+      parentRoute: typeof ApiPublicCatalogRoute
+    }
+    '/api/public/refunds/items/$id': {
+      id: '/api/public/refunds/items/$id'
+      path: '/items/$id'
+      fullPath: '/api/public/refunds/items/$id'
+      preLoaderRoute: typeof ApiPublicRefundsItemsIdRouteImport
+      parentRoute: typeof ApiPublicRefundsRoute
+    }
+    '/api/public/stock/receipts/$id': {
+      id: '/api/public/stock/receipts/$id'
+      path: '/$id'
+      fullPath: '/api/public/stock/receipts/$id'
+      preLoaderRoute: typeof ApiPublicStockReceiptsIdRouteImport
+      parentRoute: typeof ApiPublicStockReceiptsRoute
+    }
   }
 }
 
+interface ApiPublicCatalogRouteChildren {
+  ApiPublicCatalogLookupRoute: typeof ApiPublicCatalogLookupRoute
+  ApiPublicCatalogProductIdUnitsRoute: typeof ApiPublicCatalogProductIdUnitsRoute
+}
+
+const ApiPublicCatalogRouteChildren: ApiPublicCatalogRouteChildren = {
+  ApiPublicCatalogLookupRoute: ApiPublicCatalogLookupRoute,
+  ApiPublicCatalogProductIdUnitsRoute: ApiPublicCatalogProductIdUnitsRoute,
+}
+
+const ApiPublicCatalogRouteWithChildren =
+  ApiPublicCatalogRoute._addFileChildren(ApiPublicCatalogRouteChildren)
+
+interface ApiPublicCustomersRouteChildren {
+  ApiPublicCustomersIdRoute: typeof ApiPublicCustomersIdRoute
+}
+
+const ApiPublicCustomersRouteChildren: ApiPublicCustomersRouteChildren = {
+  ApiPublicCustomersIdRoute: ApiPublicCustomersIdRoute,
+}
+
+const ApiPublicCustomersRouteWithChildren =
+  ApiPublicCustomersRoute._addFileChildren(ApiPublicCustomersRouteChildren)
+
+interface ApiPublicEmployeesRouteChildren {
+  ApiPublicEmployeesIdRoute: typeof ApiPublicEmployeesIdRoute
+}
+
+const ApiPublicEmployeesRouteChildren: ApiPublicEmployeesRouteChildren = {
+  ApiPublicEmployeesIdRoute: ApiPublicEmployeesIdRoute,
+}
+
+const ApiPublicEmployeesRouteWithChildren =
+  ApiPublicEmployeesRoute._addFileChildren(ApiPublicEmployeesRouteChildren)
+
+interface ApiPublicExpensesRouteChildren {
+  ApiPublicExpensesIdRoute: typeof ApiPublicExpensesIdRoute
+}
+
+const ApiPublicExpensesRouteChildren: ApiPublicExpensesRouteChildren = {
+  ApiPublicExpensesIdRoute: ApiPublicExpensesIdRoute,
+}
+
+const ApiPublicExpensesRouteWithChildren =
+  ApiPublicExpensesRoute._addFileChildren(ApiPublicExpensesRouteChildren)
+
+interface ApiPublicProductsRouteChildren {
+  ApiPublicProductsIdRoute: typeof ApiPublicProductsIdRoute
+}
+
+const ApiPublicProductsRouteChildren: ApiPublicProductsRouteChildren = {
+  ApiPublicProductsIdRoute: ApiPublicProductsIdRoute,
+}
+
+const ApiPublicProductsRouteWithChildren =
+  ApiPublicProductsRoute._addFileChildren(ApiPublicProductsRouteChildren)
+
+interface ApiPublicRefundsRouteChildren {
+  ApiPublicRefundsIdRoute: typeof ApiPublicRefundsIdRoute
+  ApiPublicRefundsItemsIdRoute: typeof ApiPublicRefundsItemsIdRoute
+}
+
+const ApiPublicRefundsRouteChildren: ApiPublicRefundsRouteChildren = {
+  ApiPublicRefundsIdRoute: ApiPublicRefundsIdRoute,
+  ApiPublicRefundsItemsIdRoute: ApiPublicRefundsItemsIdRoute,
+}
+
+const ApiPublicRefundsRouteWithChildren =
+  ApiPublicRefundsRoute._addFileChildren(ApiPublicRefundsRouteChildren)
+
+interface ApiPublicSalesRouteChildren {
+  ApiPublicSalesIdRoute: typeof ApiPublicSalesIdRoute
+  ApiPublicSalesFindRoute: typeof ApiPublicSalesFindRoute
+}
+
+const ApiPublicSalesRouteChildren: ApiPublicSalesRouteChildren = {
+  ApiPublicSalesIdRoute: ApiPublicSalesIdRoute,
+  ApiPublicSalesFindRoute: ApiPublicSalesFindRoute,
+}
+
+const ApiPublicSalesRouteWithChildren = ApiPublicSalesRoute._addFileChildren(
+  ApiPublicSalesRouteChildren,
+)
+
+interface ApiPublicStockReceiptsRouteChildren {
+  ApiPublicStockReceiptsIdRoute: typeof ApiPublicStockReceiptsIdRoute
+}
+
+const ApiPublicStockReceiptsRouteChildren: ApiPublicStockReceiptsRouteChildren =
+  {
+    ApiPublicStockReceiptsIdRoute: ApiPublicStockReceiptsIdRoute,
+  }
+
+const ApiPublicStockReceiptsRouteWithChildren =
+  ApiPublicStockReceiptsRoute._addFileChildren(
+    ApiPublicStockReceiptsRouteChildren,
+  )
+
+interface ApiPublicStockRouteChildren {
+  ApiPublicStockReceiptsRoute: typeof ApiPublicStockReceiptsRouteWithChildren
+}
+
+const ApiPublicStockRouteChildren: ApiPublicStockRouteChildren = {
+  ApiPublicStockReceiptsRoute: ApiPublicStockReceiptsRouteWithChildren,
+}
+
+const ApiPublicStockRouteWithChildren = ApiPublicStockRoute._addFileChildren(
+  ApiPublicStockRouteChildren,
+)
+
+interface ApiPublicSuppliersRouteChildren {
+  ApiPublicSuppliersIdRoute: typeof ApiPublicSuppliersIdRoute
+}
+
+const ApiPublicSuppliersRouteChildren: ApiPublicSuppliersRouteChildren = {
+  ApiPublicSuppliersIdRoute: ApiPublicSuppliersIdRoute,
+}
+
+const ApiPublicSuppliersRouteWithChildren =
+  ApiPublicSuppliersRoute._addFileChildren(ApiPublicSuppliersRouteChildren)
+
+interface ApiPublicUnitsRouteChildren {
+  ApiPublicUnitsIdRoute: typeof ApiPublicUnitsIdRoute
+}
+
+const ApiPublicUnitsRouteChildren: ApiPublicUnitsRouteChildren = {
+  ApiPublicUnitsIdRoute: ApiPublicUnitsIdRoute,
+}
+
+const ApiPublicUnitsRouteWithChildren = ApiPublicUnitsRoute._addFileChildren(
+  ApiPublicUnitsRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiPublicAccountRoute: ApiPublicAccountRoute,
+  ApiPublicActivityRoute: ApiPublicActivityRoute,
+  ApiPublicCatalogRoute: ApiPublicCatalogRouteWithChildren,
+  ApiPublicCategoriesRoute: ApiPublicCategoriesRoute,
+  ApiPublicCustomersRoute: ApiPublicCustomersRouteWithChildren,
+  ApiPublicDashboardRoute: ApiPublicDashboardRoute,
+  ApiPublicEmployeesRoute: ApiPublicEmployeesRouteWithChildren,
+  ApiPublicExpensesRoute: ApiPublicExpensesRouteWithChildren,
+  ApiPublicExportRoute: ApiPublicExportRoute,
+  ApiPublicLocationRoute: ApiPublicLocationRoute,
+  ApiPublicMeRoute: ApiPublicMeRoute,
+  ApiPublicNotificationsRoute: ApiPublicNotificationsRoute,
+  ApiPublicPresenceRoute: ApiPublicPresenceRoute,
+  ApiPublicProductsRoute: ApiPublicProductsRouteWithChildren,
+  ApiPublicRefundsRoute: ApiPublicRefundsRouteWithChildren,
+  ApiPublicReportsRoute: ApiPublicReportsRoute,
+  ApiPublicSalesRoute: ApiPublicSalesRouteWithChildren,
+  ApiPublicSettingsRoute: ApiPublicSettingsRoute,
+  ApiPublicSetupStatusRoute: ApiPublicSetupStatusRoute,
+  ApiPublicStockRoute: ApiPublicStockRouteWithChildren,
+  ApiPublicSuppliersRoute: ApiPublicSuppliersRouteWithChildren,
+  ApiPublicUnitsRoute: ApiPublicUnitsRouteWithChildren,
+  ApiPublicVersionRoute: ApiPublicVersionRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

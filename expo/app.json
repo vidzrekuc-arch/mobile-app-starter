@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "MAKARIOUS GADGETS",
     "slug": "p1845e6735920407ba0c22891e2a51883",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "p1845e6735920407ba0c22891e2a51883",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -24,7 +28,22 @@
       "expo-status-bar",
       "expo-web-browser",
       "expo-image",
-      "expo-font"
+      "expo-font",
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MAKARIOUS GADGETS uses the camera to scan product barcodes and phone IMEI numbers when you sell or receive stock.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "MAKARIOUS GADGETS checks your location once when you start work, to confirm staff are at the shop."
+        }
+      ]
     ],
     "android": {
       "package": "app.p1845e6735920407ba0c22891e2a51883"

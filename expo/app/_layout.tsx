@@ -19,6 +19,10 @@ import { ExpandHost } from "../components/ui/ExpandCard";
 import { ReduceMotionSync, useEntranceReady } from "../lib/motion";
 import { navigationThemes, useAppColorScheme } from "../lib/theme";
 import { ToastHost } from "../components/ui/Toast";
+import { LovableApiGate } from "../components/lovable-api-gate";
+import { InactiveGate, LoadingGate, PresenceGate, SignInGate } from "../components/shop/gates";
+import { CartProvider } from "../lib/cart";
+import { SessionProvider, useShopSession } from "../lib/session";
 
 // Only Quick view has a document; the phone's type check has no DOM types.
 declare const document: {
@@ -54,6 +58,41 @@ export const unstable_settings = {
   },
 };
 
+const pushed = { headerShown: true, headerBackButtonDisplayMode: "minimal" } as const;
+
+/** Who may see the app: signed in, active at this shop, and for staff, confirmed at the shop. */
+function Screens() {
+  const { signedIn, loading, me, error } = useShopSession();
+  if (loading) return <LoadingGate />;
+  if (!signedIn) return <SignInGate />;
+  if (!me || error || !me.active || me.role === "none") return <InactiveGate />;
+  if (me.role !== "admin" && !me.accessOk) return <PresenceGate />;
+  return (
+    <Stack screenOptions={{ headerShown: false, ...platformStackOptions }}>
+      <Stack.Screen name="(tabs)" />
+      <Stack.Screen name="checkout" options={{ ...pushed, title: "Checkout" }} />
+      <Stack.Screen name="sale/[id]" options={{ ...pushed, title: "Receipt" }} />
+      <Stack.Screen name="product/[id]" options={{ ...pushed, title: "Product" }} />
+      <Stack.Screen name="unit/[id]" options={{ ...pushed, title: "Device" }} />
+      <Stack.Screen name="receive" options={{ ...pushed, title: "Receive stock" }} />
+      <Stack.Screen name="customers" options={{ ...pushed, title: "Customers" }} />
+      <Stack.Screen name="customer/[id]" options={{ ...pushed, title: "Customer" }} />
+      <Stack.Screen name="suppliers" options={{ ...pushed, title: "Suppliers" }} />
+      <Stack.Screen name="purchases" options={{ ...pushed, title: "Purchases" }} />
+      <Stack.Screen name="returns" options={{ ...pushed, title: "Returns and refunds" }} />
+      <Stack.Screen name="expenses" options={{ ...pushed, title: "Expenses" }} />
+      <Stack.Screen name="employees" options={{ ...pushed, title: "Employees" }} />
+      <Stack.Screen name="employee/[id]" options={{ ...pushed, title: "Employee" }} />
+      <Stack.Screen name="reports" options={{ ...pushed, title: "Reports" }} />
+      <Stack.Screen name="notifications" options={{ ...pushed, title: "Notifications" }} />
+      <Stack.Screen name="activity" options={{ ...pushed, title: "Activity log" }} />
+      <Stack.Screen name="location" options={{ ...pushed, title: "Shop location" }} />
+      <Stack.Screen name="settings" options={{ ...pushed, title: "Settings" }} />
+      <Stack.Screen name="privacy" options={{ ...pushed, title: "Privacy" }} />
+    </Stack>
+  );
+}
+
 export default function RootLayout() {
   const scheme = useAppColorScheme();
   const entranceReady = useEntranceReady();
@@ -86,12 +125,13 @@ export default function RootLayout() {
                 <OSBridge />
                 <StatusBar style="auto" />
                 <ExpandHost>
-                  <Stack
-                    screenOptions={{
-                      headerShown: false,
-                      ...platformStackOptions,
-                    }}
-                  />
+                  <LovableApiGate>
+                    <SessionProvider>
+                      <CartProvider>
+                        <Screens />
+                      </CartProvider>
+                    </SessionProvider>
+                  </LovableApiGate>
                 </ExpandHost>
                 <ToastHost />
               </ThemeProvider>
