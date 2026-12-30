@@ -1,4 +1,21 @@
-import type { GetSaleOutput } from "./api.gen";
+// The fields a receipt prints; both the phone app's and the website's sale details have this shape.
+export interface GetSaleOutput {
+  receiptNo: string;
+  createdAt: string;
+  status: string;
+  subtotal: number;
+  discount: number;
+  tax: number;
+  total: number;
+  amountPaid: number;
+  balance: number;
+  refundedTotal: number;
+  employeeName: string | null;
+  customer: { fullName: string; phone: string } | null;
+  items: { productName: string; imei: string | null; quantity: number; unitPrice: number; discount: number; lineTotal: number; warrantyDays: number }[];
+  payments: { method: string; amount: number; reference: string }[];
+  shop: { shopName: string; phone: string; email: string; address: string; receiptFooter: string; returnPolicy: string; taxName: string; taxRate: number };
+}
 import { dateTime, label, money, warranty } from "./format";
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c] ?? c);
