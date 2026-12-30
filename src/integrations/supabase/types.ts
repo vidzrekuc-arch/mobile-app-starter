@@ -54,6 +54,7 @@ export type Database = {
           allow_credit_sales: boolean
           email: string
           id: boolean
+          next_receipt_no: number
           phone: string
           receipt_footer: string
           receipt_prefix: string
@@ -71,6 +72,7 @@ export type Database = {
           allow_credit_sales?: boolean
           email?: string
           id?: boolean
+          next_receipt_no?: number
           phone?: string
           receipt_footer?: string
           receipt_prefix?: string
@@ -87,6 +89,7 @@ export type Database = {
           allow_credit_sales?: boolean
           email?: string
           id?: boolean
+          next_receipt_no?: number
           phone?: string
           receipt_footer?: string
           receipt_prefix?: string

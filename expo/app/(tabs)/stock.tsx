@@ -135,7 +135,7 @@ export default function StockScreen() {
             {isAdmin ? (
               <>
                 <View className="mb-item flex-row gap-stack px-inset">
-                  <Btn label="Receive stock" icon="tray.and.arrow.down" onPress={() => router.push("/receive")} className="flex-1" />
+                  <Btn label="Receive" icon="tray.and.arrow.down" onPress={() => router.push("/receive")} className="flex-1" />
                   <Btn label="New product" kind="tinted" icon="plus" onPress={() => setAdding(true)} className="flex-1" />
                 </View>
                 <View className="mb-item px-inset">
