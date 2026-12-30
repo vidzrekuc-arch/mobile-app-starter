@@ -22,9 +22,9 @@ export const Route = createFileRoute("/api/public/presence")({
           const res = ok(
             await supabaseAdmin.rpc("verify_presence", {
               _user: userId,
-              _lat: input.latitude as number,
-              _lng: input.longitude as number,
-              _accuracy: input.accuracy as number,
+              _lat: (input.latitude ?? null) as number,
+              _lng: (input.longitude ?? null) as number,
+              _accuracy: (input.accuracy ?? null) as number,
               _ip: callerIp(request),
               _code: input.code ?? "",
             }),

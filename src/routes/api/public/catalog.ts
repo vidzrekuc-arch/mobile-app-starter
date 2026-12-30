@@ -17,7 +17,7 @@ export const Route = createFileRoute("/api/public/catalog")({
             ok(
               await supabase.rpc("pos_catalog", {
                 _q: input.q?.trim() ?? "",
-                _category: input.categoryId as string,
+                _category: (input.categoryId ?? null) as string,
                 _limit: 60,
                 _offset: input.offset ?? 0,
               }),
