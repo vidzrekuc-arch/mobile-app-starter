@@ -88,7 +88,7 @@ function Screens() {
       <Stack.Screen name="activity" options={{ ...pushed, title: "Activity log" }} />
       <Stack.Screen name="location" options={{ ...pushed, title: "Shop location" }} />
       <Stack.Screen name="settings" options={{ ...pushed, title: "Settings" }} />
-      <Stack.Screen name="privacy" options={{ ...pushed, title: "Privacy" }} />
+      <Stack.Screen name="privacy" options={{ ...pushed, title: "Privacy policy" }} />
     </Stack>
   );
 }

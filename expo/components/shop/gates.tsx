@@ -12,7 +12,8 @@ import { errorText } from "@/lib/shop";
 import { signIn } from "@/lib/supabase-auth";
 import { space } from "@/lib/theme";
 
-import { Btn, Field, Icon } from "./ui";
+import { PrivacyText } from "./PrivacyText";
+import { Btn, Field, Icon, Sheet } from "./ui";
 
 function Frame({ children }: { children: ReactNode }) {
   const insets = useSafeAreaInsets();
@@ -56,6 +57,7 @@ export function SignInGate() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
+  const [policy, setPolicy] = useState(false);
 
   useEffect(() => {
     getSetupStatus()
@@ -143,6 +145,10 @@ export function SignInGate() {
       {mode === "signin" ? <Btn label="Forgot password?" kind="plain" onPress={() => (setMode("forgot"), setError(null), setInfo(null))} className="mt-stack" /> : null}
       {mode === "forgot" || (mode === "owner" && hasOwner) ? <Btn label="Back to sign in" kind="plain" onPress={() => (setMode("signin"), setError(null))} className="mt-stack" /> : null}
       {mode === "owner" && hasOwner === false ? <Btn label="I already have an account" kind="plain" onPress={() => (setMode("signin"), setError(null))} className="mt-stack" /> : null}
+      <Btn label="Privacy policy" kind="plain" onPress={() => setPolicy(true)} className="mt-stack" />
+      <Sheet visible={policy} title="Privacy policy" onClose={() => setPolicy(false)}>
+        <PrivacyText />
+      </Sheet>
     </Frame>
   );
 }
