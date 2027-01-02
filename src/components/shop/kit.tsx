@@ -322,3 +322,19 @@ export function useDebounced(value: string, ms = 250) {
   }, [value, ms]);
   return v;
 }
+
+/** Older and newer pages of a list that keeps growing. */
+export function Pager({ page, setPage, count, size = 60 }: { page: number; setPage: (p: number) => void; count: number; size?: number }) {
+  if (page === 0 && count < size) return null;
+  return (
+    <div className="mt-3 flex items-center justify-end gap-2">
+      <Button variant="outline" size="sm" disabled={page === 0} onClick={() => setPage(page - 1)}>
+        Previous
+      </Button>
+      <span className="text-sm text-muted-foreground">Page {page + 1}</span>
+      <Button variant="outline" size="sm" disabled={count < size} onClick={() => setPage(page + 1)}>
+        Next
+      </Button>
+    </div>
+  );
+}
